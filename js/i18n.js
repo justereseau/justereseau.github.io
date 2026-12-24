@@ -5,6 +5,7 @@
     fr: {
       "nav.legal": "Mentions légales",
       "nav.contact": "Contact",
+      "nav.privacy": "Confidentialité",
       "carousel.s1.title": "Hébergement de services infonuagiques",
       "carousel.s1.text": "Nous gérons les déploiements et l'hébergement de vos services infonuagiques.",
       "carousel.s2.title": "Collocation de serveurs",
@@ -34,12 +35,14 @@
       "legal.subtitle": "Avis important",
       "legal.p1": "<strong>Juste Réseau</strong> est un site personnel à vocation humoristique, créé pour le plaisir. Il n'est ni affilié, ni associé, ni représentatif d'une véritable entreprise. Les informations présentées sur cette page (statistiques, « clients », « projets », compétences, etc.) sont fictives et n'ont qu'une valeur de divertissement.",
       "legal.p2": "L'exploration, l'indexation et la reproduction du contenu de ce site par des robots d'intelligence artificielle, notamment pour l'entraînement de modèles, ne sont pas autorisées. Voir le fichier <a href=\"/robots.txt\">robots.txt</a> pour les règles applicables aux robots et moteurs de recherche.",
+      "legal.p3": "Juste Réseau fournit aussi une page de connexion à des applications privées, sur apps.justereseau.ca, strictement réservées à la famille et aux amis. La connexion avec Google sert uniquement à identifier les utilisateurs autorisés. Voir la <a href=\"/privacy.html\">politique de confidentialité</a>.",
       "footer.copyright": "&copy; Copyright <strong>JusteReseau</strong>. Tous droits réservés.",
       "footer.credits": "Conçu par <a href=\"https://bootstrapmade.com/\">BootstrapMade</a> - Propulsé par <a href=\"https://lanets.ca/\">Lan ETS</a>"
     },
     en: {
       "nav.legal": "Legal notice",
       "nav.contact": "Contact",
+      "nav.privacy": "Privacy",
       "carousel.s1.title": "Cloud service hosting",
       "carousel.s1.text": "We manage the deployment and hosting of your cloud services.",
       "carousel.s2.title": "Server colocation",
@@ -69,6 +72,7 @@
       "legal.subtitle": "Important notice",
       "legal.p1": "<strong>Juste Réseau</strong> is a personal, humorous project made just for fun. It is not affiliated with, associated with, or representative of any real company. The information shown on this page (statistics, “clients”, “projects”, skills, etc.) is fictional and for entertainment purposes only.",
       "legal.p2": "Crawling, indexing, and reproducing this site's content by artificial intelligence bots, including for model training, is not authorized. See the <a href=\"/robots.txt\">robots.txt</a> file for the rules that apply to bots and search engines.",
+      "legal.p3": "Juste Réseau also provides a sign-in page for private applications at apps.justereseau.ca, strictly reserved for friends and family. Sign in with Google is used only to identify authorized users. See the <a href=\"/privacy.html#en\">privacy policy</a>.",
       "footer.copyright": "&copy; Copyright <strong>JusteReseau</strong>. All rights reserved.",
       "footer.credits": "Designed by <a href=\"https://bootstrapmade.com/\">BootstrapMade</a> - Powered by <a href=\"https://lanets.ca/\">Lan ETS</a>"
     }
